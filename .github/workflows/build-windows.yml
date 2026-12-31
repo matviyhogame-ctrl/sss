@@ -19,11 +19,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Godot
+      - name: Set up Godot with export templates
         uses: chickensoft-games/setup-godot@v2
         with:
           version: 4.3.0
           use-dotnet: false
+          include-templates: true
 
       - name: Import project resources
         run: godot --headless --editor --path . --quit
